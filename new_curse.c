@@ -87,6 +87,7 @@ WINDOW *curscr;
 static WINDOW *virtual_scr;
 WINDOW *stdscr;
 WINDOW *last_window_refreshed;
+struct _line *top_of_win;
 
 #ifdef TIOCGWINSZ
 	struct winsize ws;
